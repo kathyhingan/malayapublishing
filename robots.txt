@@ -4,6 +4,8 @@
 User-agent: *
 Allow: /
 
+Disallow: /opt-out/
+
 # Explicitly welcome major AI crawlers (we WANT to be cited in AI answers)
 User-agent: GPTBot
 Allow: /
